@@ -75,7 +75,6 @@
       "Bash(gh pr merge*)",
       "Bash(gh repo edit*)",
       "Bash(gh release*)",
-      "Bash(gh api repos/*)",
       "Bash(./gradlew pixel6Api35Check:*)",
       "Bash(xcodebuild:*)"
     ],
